@@ -22,7 +22,7 @@ Members: 22200750 ChoiYera, 22200762 ChoiJiwon
 코드에 대한 설명(구조체 변수명, 각 함수명과 설명)을 제공합니다.
 
 ## 구조체 변수
-구조체 변수의 이름은 infomation에서 앞글자 4개를 따온 Info입니다.
+구조체 변수의 이름은 information에서 앞글자 3개를 따온 Inf입니다.
 
 구조체 변수의 memeber는 다음과 같습니다.
 
@@ -41,27 +41,44 @@ char approval: 처리 상태를 저장합니다. 미처리는 '-', 허가는 'Y'
 
 ## 직원 함수
 
+int selectMenu_Employee() : 직원용 메뉴를 보여주는 함수
+
+int addlist_Employee(Inf* a[], int index) : 휴가 신청 함수
+
+int readlist_Employee(Inf* a[], int index) : 휴가 조회 함수
+
+int deletelist_Employee(Inf* a[], int index) : 휴가 삭제 함수
+
+void updatelist_Employee(Inf* a[], int index) : 휴가 수정 함수
+
+void saveData_Employee(Inf* a[], int index) : 휴가 저장 함수
+
+int loadData_Employee(Inf* a[], int index) : 프로그램 시작 시 저장된 명단에서 정보를 불러오는 함수
+
+int searchName_Employee(Inf* a[], int index) : 이름을 검색하여 해당 이름이 명단에 포함되어있는지 확인하는 함수, 해당 이름의 index를 반환, 만일 없을 시 -1을 반환
+
+int checkDuplicated(Inf* a[], int index, char* name) : 휴가 신청시 중복되었는지 검사하는 함수
+
 
 ## 관리자 함수
-파라미터는 현재 미정, 추후 논의
 
-int selectmenu_Manager(); // 관리자에게 제공되는 메뉴들을 보여주는 함수입니다. 해당 반환 값을 통해 수행할 함수를 결정합니다.
+int selectmenu_Manager() : 관리자용 메뉴를 보여주는 함수
 
-void approve_Manager(); // 미처리된 휴가를 처리하게 하는 함수입니다.
+void approve_Manager(Inf* a[], int index) : 미처리된 휴가를 해당 함수를 통해 승인 또는 미승인함.
 
-void readList_Manager(); // 현재 휴가 명단을 조회합니다.
+void readList_Manager(Inf* a[], int index) : 휴가 명단 조회 함수
 
-int deletelist_Manager(); // 현재 휴가 명단에서 일부를 삭제하는 기능을 수행하는 함수입니다.
+int deletelist_Manager(Inf* a[], int index) : 휴가 삭제 함수
 
-void loadData_Manager(); // 저장된 명단을 불러오는 함수입니다.
+int loadData_Manager(Inf* a[], int index) : 프로그램 시작 시 저장된 명단에서 정보를 불러오는 함수
 
-void saveData_Employee(); // 변경된 데이터를 저장하는 함수입니다.
+void saveData_Manager(Inf* a[], int index); 변경된 사항을 명단에 저장하는 함수
 
-int searchName_Manager(); // 이름을 검색하여 그에 일치하는 정보를 찾는 함수입니다. 다른 함수에서 사용될 예정입니다.
-
+int searchName_Manager(Inf* a[], int index); 이름을 검색하여 해당 이름이 명단에 포함되어있는지 확인하는 함수, 해당 이름의 index를 반환, 만일 없을 시 -1을 반환
 
 
+# 한계점
 
-
-# 알고리즘
+- 중복 신청 불가능 : 휴가 명단에 이름이 저장되어있을 경우 신청 불가능
+- 배열의 크기가 정적으로 할당되어 20명의 인원만 저장 가능
 
