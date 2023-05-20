@@ -4,6 +4,7 @@ WIKI for TeamProject
 Members: 22200750 ChoiYera, 22200762 ChoiJiwon
 
 
+README.md : https://github.com/OSS2023TeamProject/project/blob/main/README.md
 
 
 
