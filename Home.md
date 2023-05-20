@@ -7,11 +7,10 @@ Project Member
 - Choi Yea Ra : https://github.com/YearaChoi
 
 
+This WIKI explain functions of this project.
+
 If you want to more information, read 'README.md'
 
 link : https://github.com/OSS2023TeamProject/project/blob/main/README.md
-
-
-This WIKI explain functions of this project.
 
 Thank You!
